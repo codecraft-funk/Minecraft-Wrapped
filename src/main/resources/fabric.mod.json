@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "minecraftwrapped",
+	"version": "${version}",
+	"name": "Minecraft Wrapped",
+	"description": "Dein Rückblick in Minecraft: Spielzeit, Lieblingsblock, Erzfeind und mehr als Folien zum Durchklicken. Drück J.",
+	"authors": [
+		"Nicole"
+	],
+	"license": "MIT",
+	"icon": "assets/minecraftwrapped/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"de.codecraft.wrapped.WrappedMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
